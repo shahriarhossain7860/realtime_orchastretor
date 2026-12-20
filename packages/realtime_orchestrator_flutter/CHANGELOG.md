@@ -1,3 +1,7 @@
+## 0.1.1
+
+- Added developer attribution, photo, GitHub, and portfolio links to README.
+
 ## 0.1.0
 
 - Initial release of `realtime_orchestrator_flutter`.

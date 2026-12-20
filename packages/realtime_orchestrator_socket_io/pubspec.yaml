@@ -1,6 +1,6 @@
 name: realtime_orchestrator_socket_io
 description: Socket.IO transport adapter for realtime_orchestrator preserving Engine.IO/Socket.IO semantics, native acknowledgements, coordinated reconnection, and room mapping.
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/shahriarhossain7860/realtime_orchastretor
 repository: https://github.com/shahriarhossain7860/realtime_orchastretor/tree/main/packages/realtime_orchestrator_socket_io
 issue_tracker: https://github.com/shahriarhossain7860/realtime_orchastretor/issues

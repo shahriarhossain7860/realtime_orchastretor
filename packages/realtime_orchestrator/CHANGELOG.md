@@ -1,3 +1,8 @@
+## 0.1.1
+
+- Added developer attribution, photo, GitHub, and portfolio links to README.
+- Added clickable `pub.dev` links to companion packages.
+
 ## 0.1.0
 
 - Initial release of `realtime_orchestrator`.

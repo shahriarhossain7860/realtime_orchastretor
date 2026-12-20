@@ -1,6 +1,6 @@
 name: realtime_orchestrator
 description: Transport-agnostic real-time communication orchestration framework for Dart and Flutter with reliable requests, delivery policies, session recovery, and diagnostics.
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/shahriarhossain7860/realtime_orchastretor
 repository: https://github.com/shahriarhossain7860/realtime_orchastretor/tree/main/packages/realtime_orchestrator
 issue_tracker: https://github.com/shahriarhossain7860/realtime_orchastretor/issues

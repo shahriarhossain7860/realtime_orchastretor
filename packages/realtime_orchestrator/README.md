@@ -35,3 +35,18 @@ Pure Dart core — runs on Android, iOS, macOS, Windows, Linux, Web, and Dart CL
 - [Repository & Full Documentation](https://github.com/shahriarhossain7860/realtime_orchastretor)
 - [Architecture](https://github.com/shahriarhossain7860/realtime_orchastretor/blob/main/docs/architecture.md)
 - [Issue Tracker](https://github.com/shahriarhossain7860/realtime_orchastretor/issues)
+
+## Companion Packages
+
+- [`realtime_orchestrator_websocket`](https://pub.dev/packages/realtime_orchestrator_websocket) — WebSocket transport adapter (`web_socket_channel`)
+- [`realtime_orchestrator_socket_io`](https://pub.dev/packages/realtime_orchestrator_socket_io) — Socket.IO transport adapter (`socket_io_client`)
+- [`realtime_orchestrator_flutter`](https://pub.dev/packages/realtime_orchestrator_flutter) — Flutter widgets, lifecycle observer, and diagnostics overlay
+
+## Developer
+
+**Developed by:** Sharif Shahriar Hossain
+
+<img src="https://raw.githubusercontent.com/shahriarhossain7860/realtime_orchastretor/main/assets/sharif_shahriar_hossain.jpg" width="160" alt="Sharif Shahriar Hossain" />
+
+- **GitHub:** [https://github.com/shahriarhossain7860](https://github.com/shahriarhossain7860)
+- **Portfolio:** [https://sharif-portfolio-web.vercel.app/](https://sharif-portfolio-web.vercel.app/)

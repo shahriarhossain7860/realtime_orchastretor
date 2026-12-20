@@ -1,6 +1,6 @@
 name: realtime_orchestrator_flutter
 description: Flutter widgets, app lifecycle coordination, network restoration hooks, and diagnostics overlay for realtime_orchestrator.
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/shahriarhossain7860/realtime_orchastretor
 repository: https://github.com/shahriarhossain7860/realtime_orchastretor/tree/main/packages/realtime_orchestrator_flutter
 issue_tracker: https://github.com/shahriarhossain7860/realtime_orchastretor/issues

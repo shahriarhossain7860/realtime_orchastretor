@@ -1,6 +1,6 @@
 name: realtime_orchestrator_websocket
 description: Cross-platform WebSocket transport adapter for realtime_orchestrator with capability discovery, error normalization, optional JSON heartbeats, and correlation framing.
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/shahriarhossain7860/realtime_orchastretor
 repository: https://github.com/shahriarhossain7860/realtime_orchastretor/tree/main/packages/realtime_orchestrator_websocket
 issue_tracker: https://github.com/shahriarhossain7860/realtime_orchastretor/issues

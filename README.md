@@ -95,6 +95,15 @@ dart pub publish -C packages/realtime_orchestrator_socket_io
 dart pub publish -C packages/realtime_orchestrator_flutter
 ```
 
+## Developer
+
+**Developed by:** Sharif Shahriar Hossain
+
+<img src="https://raw.githubusercontent.com/shahriarhossain7860/realtime_orchastretor/main/assets/sharif_shahriar_hossain.jpg" width="160" alt="Sharif Shahriar Hossain" />
+
+- **GitHub:** [https://github.com/shahriarhossain7860](https://github.com/shahriarhossain7860)
+- **Portfolio:** [https://sharif-portfolio-web.vercel.app/](https://sharif-portfolio-web.vercel.app/)
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
