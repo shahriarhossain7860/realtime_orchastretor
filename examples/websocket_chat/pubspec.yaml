@@ -1,0 +1,12 @@
+name: websocket_chat_example
+description: WebSocket chat example demonstrating typed events, correlated requests, heartbeats, and channel subscriptions with realtime_orchestrator.
+publish_to: none
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  realtime_orchestrator:
+    path: ../../packages/realtime_orchestrator
+  realtime_orchestrator_websocket:
+    path: ../../packages/realtime_orchestrator_websocket

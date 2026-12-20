@@ -1,0 +1,10 @@
+name: offline_message_demo
+description: Demonstrates priority-ordered offline persistence, TTL pruning, idempotency keys, and replay after reconnection.
+publish_to: none
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  realtime_orchestrator:
+    path: ../../packages/realtime_orchestrator

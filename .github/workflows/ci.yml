@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  analyze-and-test-dart:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - name: Resolve workspace dependencies
+        run: dart pub get
+      - name: Verify formatting
+        run: dart format --output=none --set-exit-if-changed packages
+      - name: Analyze all packages
+        run: dart analyze --fatal-infos
+      - name: Test realtime_orchestrator
+        working-directory: packages/realtime_orchestrator
+        run: dart test
+      - name: Test realtime_orchestrator_websocket
+        working-directory: packages/realtime_orchestrator_websocket
+        run: dart test
+      - name: Test realtime_orchestrator_socket_io
+        working-directory: packages/realtime_orchestrator_socket_io
+        run: dart test
+      - name: Test realtime_orchestrator_flutter
+        working-directory: packages/realtime_orchestrator_flutter
+        run: flutter test

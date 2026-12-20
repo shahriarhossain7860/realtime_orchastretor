@@ -1,0 +1,12 @@
+name: realtime_orchestrator_workspace
+description: Monorepo workspace for the realtime_orchestrator Dart & Flutter packages.
+publish_to: none
+
+environment:
+  sdk: ^3.6.0
+
+workspace:
+  - packages/realtime_orchestrator
+  - packages/realtime_orchestrator_websocket
+  - packages/realtime_orchestrator_socket_io
+  - packages/realtime_orchestrator_flutter

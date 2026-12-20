@@ -1,0 +1,15 @@
+name: realtime_monitoring_demo
+description: Demonstrates multi-client orchestration, Flutter diagnostics overlay, and live HealthSnapshot inspection.
+publish_to: none
+
+environment:
+  sdk: ^3.6.0
+  flutter: '>=3.24.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  realtime_orchestrator:
+    path: ../../packages/realtime_orchestrator
+  realtime_orchestrator_flutter:
+    path: ../../packages/realtime_orchestrator_flutter

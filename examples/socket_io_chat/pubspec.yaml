@@ -1,0 +1,12 @@
+name: socket_io_chat_example
+description: Socket.IO chat example demonstrating namespaces, native ACKs, room subscription mapping, and coordinated reconnection.
+publish_to: none
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  realtime_orchestrator:
+    path: ../../packages/realtime_orchestrator
+  realtime_orchestrator_socket_io:
+    path: ../../packages/realtime_orchestrator_socket_io

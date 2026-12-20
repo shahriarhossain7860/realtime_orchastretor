@@ -1,0 +1,29 @@
+name: Publish Dry Run
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  dry-run:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        package:
+          - packages/realtime_orchestrator
+          - packages/realtime_orchestrator_websocket
+          - packages/realtime_orchestrator_socket_io
+          - packages/realtime_orchestrator_flutter
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - name: Resolve workspace
+        run: dart pub get
+      - name: Validate ${{ matrix.package }}
+        working-directory: ${{ matrix.package }}
+        run: dart pub publish --dry-run
